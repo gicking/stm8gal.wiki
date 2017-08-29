@@ -1,0 +1,33 @@
+Currently _stm8gal_ has only been tested for some operating systems and a few USB-RS232 adapters. However, since only standard COM-port routines are used, it should run without changes under all Win and POSIX platforms. In any case, below please find a list of tested STM8 devices, operating systems and hardware setups. 
+
+***
+
+tested successfully with following operating systems:
+- Windows 7 Professional SP1
+- Windows Vista Home Basic SP2
+- MacOS X 10.10 and 10.11
+- Ubuntu 14.04 LTS
+- Raspberry Pi 1+2 Model B running Raspbian (USB and UART)
+
+***
+
+tested successfully with following USB<->RS232 adapter chips:
+- [FTD232](http://www.ftdichip.com)
+- [PL2303](http://www.prolific.com.tw/US/index.aspx)
+- [CP2101](http://www.silabs.com)
+- [CH340](http://www.wch.cn)
+
+***
+
+tested successfully with STM8 devices:
+- STM8S208MB / STM8AF52AA
+- STM8S105C6 (STM8S Discovery Board)
+- STM8L152C6 (STM8L Discovery Board)
+
+***
+
+test matrix:
+
+![test matrix](https://github.com/gicking/stm8gal/blob/master/images/test_matrix.png)
+
+Please add to the above lists if you can verify new setups - else please drop me a note with the technical details and the corresponding error message. Thanks a lot in advance! 
