@@ -11,7 +11,7 @@ _stm8gal_ is an application for programming or reading out the STM8 microcontrol
 Note: [_stm8gal_](https://github.com/gicking/stm8gal) is identical to [_STM8_serial_flasher_](https://github.com/gicking/STM8_serial_flasher). It was only renamed after a [proposal by Philipp Krause](https://github.com/gicking/STM8_serial_flasher/issues/10)
 
 Tools with similar functionality are:
-- [_Flash Loader Demonstrator_](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257525?s_searchtype=keyword) by STM (Windows only)
+- [_Flash Loader Demonstrator (UM0462)_](http://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm8-software-development-tools/stm8-programmers/flasher-stm8.html) by STM (Windows only)
 - [_stm8flasher_](http://sourceforge.net/p/oggstreamer/stm8flasher) by ottinger (Windows & Linux)
 - [_stm-serial-flasher_](https://github.com/Gamadril/stm-serial-flasher) by gamadril (Chrome)
 
