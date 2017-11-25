@@ -13,4 +13,4 @@ use any of the below options for building the tool:
 
 ### MacOS X & Linux
 * open a terminal and change to the project directory. Then type "make"
-* double-click '_compile.command'. May require giving execute permissions via "chmod a+x *.command"
+* double-click '_compile.sh'. May require giving execute permissions via "chmod a+x *.command"
