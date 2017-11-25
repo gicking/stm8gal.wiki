@@ -39,13 +39,12 @@ Tools with similar functionality are:
 
 - the BSL can be entered only within 1s after reset. Reset can be triggered manually (reset button), via DTR (requires connection of DTR to STM8 RST pin), or via Raspberry Pi pin GPIO18 (see page [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup))
 
-- bootloader programming via UART, SPI or CAN is supported by most STM8 devices. However, not all devices support each interface. Also, some UART-BSLs operate in "reply mode", which require a "Rx echo" for each sent byte. A full description of the bootloaders can be found in [UM0560](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/CD00201192.pdf) by STM. Here is an overview of STM8 devices with respective bootloader mode:
+- bootloader programming via UART, SPI or CAN is supported by most STM8 devices. However, not all devices support each interface. A full description of the bootloaders can be found in [UM0560](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/CD00201192.pdf), including an overview of STM8 devices with respective bootloader mode:
 
 ![STM8 BSL Modes](https://github.com/gicking/stm8gal/blob/master/images/BSL_Modes.png)
 
-This mode is implemented to support single-wire interfaces like LIN or ISO9141. 
-In additions, some UART-BSLs operate in "reply mode", which require a "Rx echo" for each sent byte. This mode is implemented to support single-wire interfaces like LIN or ISO9141. For UART-BSL "reply mode" and dual wires, _stm8gal_ has to echo each received byte individually, which results in low upload speed.
+- the UART "reply" mode supports single-wire interfaces like LIN or ISO9141. It requires a "Rx echo" for each sent byte. Reply mode with dual wires therefore requires  _stm8gal_ to echo each received byte individually, which results in very low upload speed.
 
-- for an overview of STM8 devices with BSL modes see [UM0560](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/CD00201192.pdf) by STM. The STM32 uses a very similar communication protocol, so adapting the flasher tool for STM32 should be straightforward. However, I have no board available, but please feel free to go ahead...
+- the STM32 uses a very similar bootloader protocol, so adapting the flasher tool for STM32 should be straightforward. However, I have no board available, but please feel free to go ahead...
 
 See other Wiki pages for instructions on [building](https://github.com/gicking/stm8gal/wiki/Building-the-Software), [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup), and [using](https://github.com/gicking/stm8gal/wiki/Using-the-Software) the software. Have fun! ![:-)](http://fun.resplace.net/Emoticons/LOLLaughingOutLoad/LOL.gif)
