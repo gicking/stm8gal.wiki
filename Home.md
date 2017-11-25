@@ -23,7 +23,7 @@ Tools with similar functionality are:
 
 - the [Raspberry Pi](https://www.raspberrypi.org), or similar “embedded PCs“ with direct access to GPIO pins, allow a direct connection of the STM8 interface pins. For an example setup see page [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup).
 
-- when directly connecting IO pins, pay special attention to compatible voltage levels, e.g. **never** connect a 5V adapter to 3.3V STM8 pins ore vice versa!
+- when directly connecting GPIO pins, pay special attention to compatible voltage levels, e.g. **never** connect a 5V adapter to 3.3V STM8 pins ore vice versa!
 
 - the STM8 ROM bootloader (=BSL) must be enables for uploading new code 
 
