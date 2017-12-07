@@ -9,6 +9,7 @@ tested successfully with following operating systems:
 - MacOS X 10.10 and 10.11
 - Ubuntu 16.04 LTS
 - Raspberry Pi 1+2 Model B running Raspbian Jessie (USB and UART)
+- Raspberry Pi 3 running Raspbian Stretch (USB and UART)
 
 ***
 

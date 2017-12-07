@@ -38,7 +38,7 @@ example: [Raspberry Pi B model 2](https://www.raspberrypi.org/) and [STM8S Disco
 
   - configure STM8S Discovery for 3.3V supply to avoid damage to the Raspberry Pi 3.3V GPIOs 
 
-  - reset via GPIO18 pin requires user to be member of group GPIO (sudo usermod -a -G gpio $(whoami))
+  - reset via wiringPi pin 1 (=GPIO18 on Pi3) requires user to be member of group gpio (sudo usermod -a -G gpio $(whoami))
 
   - for pinning of Raspberry Pi GPIO connector see e.g. [here](http://www.element14.com/community/servlet/JiveServlet/previewBody/73950-102-4-309126/GPIO_Pi2.png). The relevant pins are identical for models 1 and 2.
 
@@ -48,6 +48,8 @@ example: [Raspberry Pi B model 2](https://www.raspberrypi.org/) and [STM8S Disco
 
 ## Notes:
 
-- the BSL can be entered only within 1s after reset. Reset can be triggered manually (reset button), via DTR (requires connection of DTR to STM8 RST pin), or via Raspberry Pi pin GPIO18
+- the BSL can be entered only within 1s after reset. Reset can be triggered manually (reset button), via DTR (requires connection of DTR to STM8 RST pin), or via Raspberry Pi wiringPi pin 1 (=GPIO18 on Pi3)
 
 - for direct pin connections, e.g. from Raspberry Pi or a USB adapters, please assert compatible voltage levels to avoid hardware damage 
+
+
