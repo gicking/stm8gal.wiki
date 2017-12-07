@@ -37,7 +37,7 @@ Tools with similar functionality are:
 
   - _stm8gal_ by default activates the BSL after upload (see page [usage](https://github.com/gicking/stm8gal/wiki/Using-the-Software)) 
 
-- the BSL can be entered only within 1s after reset. Reset can be triggered manually (reset button), via DTR (requires connection of DTR to STM8 RST pin), or via Raspberry Pi wiringPi pin 1 (=GPIO18 on Pi3) (see page [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup))
+- the BSL can be entered only within 1s after reset. Reset can be triggered manually (reset button), via DTR (requires connection of DTR to STM8 RST pin), or via Raspberry Pi connector pi 12 (see page [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup))
 
 - bootloader programming via UART, SPI or CAN is supported by most STM8 devices. However, not all devices support each interface. A full description of the bootloaders can be found in [UM0560](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/CD00201192.pdf), including an overview of STM8 devices with respective bootloader mode:
 

@@ -19,7 +19,7 @@ use any of the below options for building the tool:
 
 ### RaspberryPi
 * same applies as Linux above
-* reset STM8 via wiringPi pin 1 (=GPIO18 on Pi3) requires
+* reset STM8 via connector pin 12 requires
   * [wiringPi](http://wiringpi.com/) to be installed (is default for Raspbian)
   * user to be member of group gpio (sudo usermod -a -G gpio $(whoami))
   * -DUSE_WIRING and -lwiringPi set in Makefile. If not installed, comment out this section

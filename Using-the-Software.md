@@ -6,7 +6,7 @@ _stm8gal_ is a commandline tool without graphical interface (yet). The applicati
     -p port                name of communication port (default: list available ports)
     -b rate                communication baudrate in Baud (default: 230400)
     -u mode                UART mode: 0=duplex, 1=1-wire reply, 2=2-wire reply (default: duplex)
-    -R ch                  reset STM8: 1=DTR line (RS232), 2=send 'Re5eT!' @ 115.2kBaud, 3=pin1/GPIO18 (Raspi) (default: no reset)
+    -R ch                  reset STM8: 1=DTR line (RS232), 2=send 'Re5eT!' @ 115.2kBaud, 3=connector pin 12 (Raspi) (default: no reset)
     -e                     erase P-flash and D-flash prior to upload (default: skip)
     -w infile              upload s19 or intel-hex file to flash (default: skip)
       -x                   don't enable ROM bootloader after upload (default: enable)
@@ -19,9 +19,9 @@ _stm8gal_ is a commandline tool without graphical interface (yet). The applicati
 
 *Examples:* 
 
-- program STM8S Discovery Board via UART pins from Raspberry Pi with reset via GPIO18 (see [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup)):
+- program STM8S Discovery Board via UART pins from Raspberry Pi with reset via GPIO (see [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup)):
 
-  -`stm8gal -p /dev/ttyAMA0 -b 57600 -u 2 -w main.hex -r 3 -Q`
+  -`stm8gal -p /dev/ttyAMA0 -b 57600 -u 2 -w main.hex -R 3 -Q`
 
 - program STM8S `muBoard` from Raspberry Pi or Linux workstation via USB with manual reset:
 
@@ -29,11 +29,11 @@ _stm8gal_ is a commandline tool without graphical interface (yet). The applicati
 
 - program STM8S `muBoard` from Raspberry Pi or Linux workstation via USB with reset via command:
 
-  -`stm8gal -p /dev/ttyUSB0 -w main.hex -r 2 -Q`
+  -`stm8gal -p /dev/ttyUSB0 -w main.hex -R 2 -Q`
 
 - program STM8S `muBoard` from Windows via USB with reset via DTR:
 
-  -`stm8gal.exe -p COM10 -w main.hex -Q -r 1`
+  -`stm8gal.exe -p COM10 -w main.hex -Q -R 1`
 
 - memory dump STM8S `muBoard` to Motorola-S19 file on Linux workstation via USB with manual reset and verbose output:
 
