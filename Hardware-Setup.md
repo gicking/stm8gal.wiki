@@ -38,7 +38,7 @@ example: [Raspberry Pi B model 2](https://www.raspberrypi.org/) and [STM8S Disco
 
   - configure STM8S Discovery for 3.3V supply to avoid damage to the Raspberry Pi 3.3V GPIOs 
 
-  - automatic reset via GPIO18 pin requires "sudo" permissions
+  - reset via GPIO18 pin requires user to be member of group GPIO (sudo usermod -a -G gpio $(whoami))
 
   - for pinning of Raspberry Pi GPIO connector see e.g. [here](http://www.element14.com/community/servlet/JiveServlet/previewBody/73950-102-4-309126/GPIO_Pi2.png). The relevant pins are identical for models 1 and 2.
 

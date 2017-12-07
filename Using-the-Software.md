@@ -6,7 +6,7 @@ _stm8gal_ is a commandline tool without graphical interface (yet). The applicati
     -p port                name of communication port (default: list available ports)
     -b rate                communication baudrate in Baud (default: 230400)
     -u mode                UART mode: 0=duplex, 1=1-wire reply, 2=2-wire reply (default: duplex)
-    -R ch                  reset STM8: 1=DTR line (RS232), 2=send 'Re5eT!' @ 115.2kBaud (default: no reset)
+    -R ch                  reset STM8: 1=DTR line (RS232), 2=send 'Re5eT!' @ 115.2kBaud, 3=GPIO18 pin (Raspi) (default: no reset)
     -e                     erase P-flash and D-flash prior to upload (default: skip)
     -w infile              upload s19 or intel-hex file to flash (default: skip)
       -x                   don't enable ROM bootloader after upload (default: enable)
@@ -50,4 +50,4 @@ _stm8gal_ is a commandline tool without graphical interface (yet). The applicati
 
 - access to a serial port may be prohibited under Linux. To grant access rights see [here](https://bugs.launchpad.net/ubuntu/+source/gtkterm/+bug/949597)
 
-- access to GPIO pins under Raspbian by default requires sudo access permissions. Until someone shows me a more elegant way, I use the simple "echo" method described [here](http://unix.stackexchange.com/questions/118716/unable-to-write-to-a-gpio-pin-despite-file-permissions-on-sys-class-gpio-gpio18)
+- access to GPIO pins under Raspbian requires user to be member of group GPIO (sudo usermod -a -G gpio $(whoami))
