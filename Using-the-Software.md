@@ -22,6 +22,7 @@ _stm8gal_ is a commandline tool without graphical interface (yet). The applicati
 - program STM8S Discovery Board via UART pins from Raspberry Pi with reset via GPIO (see [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup)):
 
   -`stm8gal -p /dev/ttyAMA0 -b 57600 -u 2 -w main.hex -R 3 -Q`   (RasPi 1+2)
+  
   -`stm8gal -p /dev/serial0 -b 57600 -u 2 -w main.hex -R 3 -Q`   (RasPi 3)
 
 - program STM8S `[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)` from Raspberry Pi or Linux workstation via USB with manual reset:
