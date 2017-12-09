@@ -13,13 +13,13 @@ Prior to upload the STM8 bootloader needs to be activated via option bytes. If r
 
 # Via USB-UART adapter:
 
-example: [Raspberry Pi B model 2](https://www.raspberrypi.org/) and custom STM8S board ("muBoard") with built-in USB-UART adapter:
+example: [Raspberry Pi B model 2](https://www.raspberrypi.org/) and custom STM8S board ("[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)") with built-in USB-UART adapter:
 
 ![RasPi2_muBoard_Setup](https://github.com/gicking/stm8gal/blob/master/images/RasPi2_muBoard_Setup.jpg)
 
 1. supply the STM8 board, here via USB
  
-2. connect board via USB/RS232 to PC and note name of COM port, e.g. COM10 (Win) or /dev/ttyUSB0 (Debian). Hint: launching _stm8gal_ without argument lists all available ports
+2. connect board via USB/RS232 to PC and note name of COM port, e.g. COM10 (Win) or /dev/ttyUSB0 (Debian). Hint: launching _stm8gal_ without argument lists the available ports
 
 3. program the STM8 via _stm8gal_ application as described on page [usage](https://github.com/gicking/stm8gal/wiki/Using-the-Software). Hint: the Makefile in subfolder [BSL_activate](https://github.com/gicking/stm8gal/tree/master/BSL_activate) contains an example how to flash at the bottom
 
@@ -38,9 +38,9 @@ example: [Raspberry Pi B model 2](https://www.raspberrypi.org/) and [STM8S Disco
 
   - configure STM8S Discovery for 3.3V supply to avoid damage to the Raspberry Pi 3.3V GPIOs 
 
-  - reset via connector pin 12 requires user to be member of group gpio (sudo usermod -a -G gpio $(whoami))
+  - STM8 reset via connector pin 12 requires [wiringPi installed with user access](https://github.com/gicking/stm8gal/wiki/Building-the-Software.md)
 
-  - for pinning of Raspberry Pi GPIO connector see e.g. [here](https://pinout.xyz)
+  - for pinning of Raspberry Pi GPIO connector type "[gpio readall](http://wiringpi.com/the-gpio-utility/)" on the command line, or see e.g. [here](https://pinout.xyz)
 
 ![RasPi_Discovery_Connect](https://github.com/gicking/stm8gal/blob/master/images/connect.png)
 

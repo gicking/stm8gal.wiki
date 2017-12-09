@@ -22,7 +22,8 @@ tested successfully with following USB<->UART adapter chips:
 ***
 
 tested successfully with STM8 devices:
-- STM8S208MB / STM8AF52AA
+- STM8S208MB (custom "[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)")
+- STM8AF52AA (custom "[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)")
 - STM8S105C6 (STM8S Discovery Board)
 - STM8L152C6 (STM8L Discovery Board)
 

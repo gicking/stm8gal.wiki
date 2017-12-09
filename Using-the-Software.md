@@ -21,25 +21,26 @@ _stm8gal_ is a commandline tool without graphical interface (yet). The applicati
 
 - program STM8S Discovery Board via UART pins from Raspberry Pi with reset via GPIO (see [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup)):
 
-  -`stm8gal -p /dev/ttyAMA0 -b 57600 -u 2 -w main.hex -R 3 -Q`
+  -`stm8gal -p /dev/ttyAMA0 -b 57600 -u 2 -w main.hex -R 3 -Q`   (RasPi 1+2)
+  -`stm8gal -p /dev/serial0 -b 57600 -u 2 -w main.hex -R 3 -Q`   (RasPi 3)
 
-- program STM8S `muBoard` from Raspberry Pi or Linux workstation via USB with manual reset:
+- program STM8S `[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)` from Raspberry Pi or Linux workstation via USB with manual reset:
 
   -`stm8gal -p /dev/ttyUSB0 -w main.hex`
 
-- program STM8S `muBoard` from Raspberry Pi or Linux workstation via USB with reset via command:
+- program STM8S `[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)` from Raspberry Pi or Linux workstation via USB with reset via command:
 
   -`stm8gal -p /dev/ttyUSB0 -w main.hex -R 2 -Q`
 
-- program STM8S `muBoard` from Windows via USB with reset via DTR:
+- program STM8S `[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)` from Windows via USB with reset via DTR:
 
   -`stm8gal.exe -p COM10 -w main.hex -Q -R 1`
 
-- memory dump STM8S `muBoard` to Motorola-S19 file on Linux workstation via USB with manual reset and verbose output:
+- memory dump STM8S `[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)` to Motorola-S19 file on Linux workstation via USB with manual reset and verbose output:
 
   -`stm8gal -p /dev/ttyUSB0 -r 0x8000 0x8FFF dump.s19 -Q -V`
 
-- memory dump STM8S `muBoard` to plain textfile on Linux workstation via USB with manual reset and verbose output:
+- memory dump STM8S `[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)` to plain textfile on Linux workstation via USB with manual reset and verbose output:
 
   -`stm8gal -p /dev/ttyUSB0 -r 0x8000 0x8FFF dump.txt -Q -V`
 

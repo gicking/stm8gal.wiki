@@ -21,7 +21,7 @@ Tools with similar functionality are:
 
 - the popular [STM8S Discovery](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) and [STM8L Discovery](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1532/PF250636?s_searchtype=keyword) boards connect to a standard PC via SWIM (=debug) interface, so a separate adapter is required to connect to the respective STM8 interface pins. For examples see [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup) or this [tutorial](http://colecovision.eu/stm8/STM8L-DISCOVERY%20Serial.shtml).
 
-- the [Raspberry Pi](https://www.raspberrypi.org), or similar “embedded PCs“ with direct access to GPIO pins, allow a direct connection of the STM8 interface pins. For an example setup see page [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup).
+- the [Raspberry Pi](https://www.raspberrypi.org), and other “embedded PCs“ with direct access to GPIO pins, allow a direct connection of the STM8 interface pins. For an example setup see page [hardware setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup).
 
 - when directly connecting GPIO pins, pay special attention to compatible voltage levels, e.g. **never** connect a 5V adapter to 3.3V STM8 pins ore vice versa!
 

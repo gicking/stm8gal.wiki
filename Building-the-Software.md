@@ -11,16 +11,22 @@ use any of the below options for building the tool:
 
 ***
 
-### MacOS X & Linux
+### Linux
 * open a terminal and change to the project directory. Then type "make"
-* double-click '_compile.sh'. May require giving execute permissions via "chmod a+x *.command"
+* alternatively double-click '_compile.sh'. May require execute permissions via "chmod u+x *.sh"
 
 ***
 
 ### RaspberryPi
 * same applies as Linux above
-* reset STM8 via connector pin 12 requires
-  * [wiringPi](http://wiringpi.com/) to be installed (is default for Raspbian)
-  * user to be member of group gpio (sudo usermod -a -G gpio $(whoami))
-  * -DUSE_WIRING and -lwiringPi set in Makefile. If not installed, comment out this section
+* for reset STM8 via connector pin:
+  * install [wiringPi](http://wiringpi.com/) if required. To check type "gpio readall" in commandline
+  * add user to group gpio (sudo usermod -a -G gpio $(whoami))
+* else:
+  * comment "-DUSE_WIRING" and "-lwiringPi" in Makefile
+  
+***
+
+### MacOS
+* same as for Linux above. However, for double-click rename *.sh to *.command
 
