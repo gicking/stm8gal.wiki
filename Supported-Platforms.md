@@ -3,13 +3,13 @@ Currently _stm8gal_ has only been tested for some operating systems and USB-UART
 ***
 
 tested successfully with following operating systems:
-- Windows 7 Professional SP1
-- Windows 8 Professional
-- Windows Vista Home Basic SP2
-- MacOS X 10.10 and 10.11
-- Ubuntu 16.04 LTS
-- Raspberry Pi 1+2 Model B running Raspbian Jessie (USB and UART)
-- Raspberry Pi 3 running Raspbian Stretch (USB and UART)
+- Windows 7 Professional SP1 (USB to UART)
+- Windows 8 Professional (USB to UART)
+- Windows Vista Home Basic SP2 (USB to UART)
+- MacOS X 10.10 and 10.11 (USB to UART)
+- Ubuntu 16.04 LTS (USB to UART)
+- Raspberry Pi 1+2 Model B running Raspbian Jessie (USB to UART, and UART to UART)
+- Raspberry Pi 3 running Raspbian Stretch (USB to UART, UART to UART, and SPI to SPI)
 
 ***
 
@@ -24,8 +24,10 @@ tested successfully with following USB<->UART adapter chips:
 tested successfully with STM8 devices:
 - STM8S208MB (custom "[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)")
 - STM8AF52AA (custom "[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)")
-- STM8S105C6 (STM8S Discovery Board)
-- STM8L152C6 (STM8L Discovery Board)
+- STM8S105C6 [STM8S Discovery Board](http://www.st.com/en/evaluation-tools/stm8s-discovery.html)
+- STM8L152C6 [STM8L Discovery Board](http://www.st.com/en/evaluation-tools/stm8l-discovery.html)
+- STM8AF5288 [STM8A Discovery Board 1](http://www.st.com/en/evaluation-tools/stm8a-discovery.html)
+- STM8AL3L68 [STM8A Discovery Board 2](http://www.st.com/en/evaluation-tools/stm8a-discovery.html)
 
 test matrix:
 
