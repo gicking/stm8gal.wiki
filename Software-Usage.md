@@ -52,7 +52,6 @@ Prior to upload the STM8 bootloader needs to be activated via option bytes. If r
 
  
 ![RasPi3_Discovery_UART_Setup](https://github.com/gicking/stm8gal/blob/master/images/RasPi3_Discovery_UART_Setup.jpg)
-
 ![RasPi_Discovery_UART_connect](https://github.com/gicking/stm8gal/blob/master/images/RasPi_UART_connect.png)
 
   - software usage:
