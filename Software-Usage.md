@@ -54,9 +54,21 @@ program [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC9
 
 ***
 
-- program STM8S Discovery Board via SPI pins from Raspberry Pi with reset via GPIO (see page [Hardware Setup](https://github.com/gicking/stm8gal/wiki/Hardware-Setup)):
+program [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) via SPI pins from [Raspberry Pi](https://www.raspberrypi.org/) using spidev with reset via GPIO:
+
+1. connect the [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) to the [Raspberry Pi](https://www.raspberrypi.org/) in the same sequence as shown below. Notes:
+    - configure STM8S Discovery for 3.3V supply to avoid damage to the Raspberry Pi 3.3V GPIOs 
+    - STM8 reset via header pin 12 requires [wiringPi installed with user access](https://github.com/gicking/stm8gal/wiki/Building-the-Software.md)
+    - for pinning of the Raspberry Pi GPIO header type "[gpio readall](http://wiringpi.com/the-gpio-utility/)" on the command line, or see e.g. [here](https://pinout.xyz)
+
+![RasPi3_Discovery_SPI_Setup](https://github.com/gicking/stm8gal/blob/master/images/RasPi3_Discovery_SPI_Setup.jpg)
+![RasPi_Discovery_SPI_connect](https://github.com/gicking/stm8gal/blob/master/images/RasPi_SPI_connect.png)
+
+2. software usage:
 
   -`stm8gal -i 1 -p /dev/spidev0.0 -w main.ihx -R 3`
+
+***
 
 - program STM8S `[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)` from Raspberry Pi or Linux workstation via USB with manual reset:
 
