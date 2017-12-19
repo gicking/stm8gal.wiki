@@ -33,7 +33,7 @@ use any of the below options for building the tool:
   * add user to group dialout (sudo usermod -a -G dialout $(whoami))
 * for SPI communication via GPIO header:
   * install spidev if required (is pre-installed for Raspbian Stretch and above)
-  * specify "CFLAGS += -DUSE_SPI" in Makefile
+  * specify "CFLAGS += -DUSE_SPIDEV" in Makefile
   * enable SPI access via 'raspi-config'
   * add user to group spi (sudo usermod -a -G gpio $(whoami))
   
