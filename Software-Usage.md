@@ -1,3 +1,5 @@
+## Usage
+
 _stm8gal_ is a commandline tool without graphical interface (volunteers...?). The application is called from the command line or via shell script using the following syntax:
 
 `stm8gal [-h] [-i interface] [-p port] [-b rate] [-u mode] [-R ch] [-e] [-w infile] [-x] [-v] [-r start stop outfile] [-j] [-q]`
@@ -18,7 +20,7 @@ _stm8gal_ is a commandline tool without graphical interface (volunteers...?). Th
 
 ***
 
-*General Notes:* 
+## General Notes
 
 To program via _stm8gal_, communication between PC and STM8 must be possible. On the STM8 side this is via [UART](https://en.wikipedia.org/wiki/UART) or [SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus), on the PC side this is generally via USB or RS232. Therefore an adapter between the different interfaces is required, e.g. [UM232R](http://de.farnell.com/ftdi/um232r/evaluationskit-usb-uart-ttl-ft232rl/dp/1146036?ost=UM232R). 
 
@@ -26,31 +28,29 @@ Exception is the [Raspberry Pi](https://www.raspberrypi.org) or similar “embed
 
 Alternatively an [Arduino](https://www.arduino.cc) can be used to act as a USB<->SPI bridge using a dedicated "gateway software". For the Arduino project and a technical documentation see the Arduino [SPI_bridge](xxx) repository.
 
-Prior to upload the STM8 bootloader needs to be activated via option bytes. If required, activate the STM8 bootloader
+Prior to upload the STM8 bootloader needs to be activated via option bytes. For details see the respective STM8 device datasheet. If required, change the option bytes via SWIM debug interface and
 
-  - with the free [ST Visual Programmer](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF210568?s_searchtype=keyword) application by STM (Windows only)
+  - direct write using proprietary [ST Visual Programmer](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF210568?s_searchtype=keyword) application by STM (Windows only)
 
-  - by uploading and running the STM8 program in subfolder [BSL_activate](https://github.com/gicking/stm8gal/tree/master/BSL_activate) using [stm8flash](https://github.com/vdudouyt/stm8flash) by Valentin Dudouyt (programmer via SWIM interface). 
+  - uploading and running the STM8 program in subfolder [BSL_activate](https://github.com/gicking/stm8gal/tree/master/BSL_activate) using [stm8flash](https://github.com/vdudouyt/stm8flash) by Valentin Dudouyt (OS SWIM programmer) 
 
 ***
 
-*Examples:* 
+## Examples 
 
-program [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) via UART pins from [Raspberry Pi](https://www.raspberrypi.org/) with reset via GPIO:
+### Program [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) via UART pins from [Raspberry Pi](https://www.raspberrypi.org/) with reset via GPIO
 
 1. connect the [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) to the [Raspberry Pi](https://www.raspberrypi.org/) in the same sequence as shown below. Notes:
-    - configure STM8S Discovery for 3.3V supply to avoid damage to the Raspberry Pi 3.3V GPIOs 
-    - STM8 reset via header pin 12 requires [wiringPi installed with user access](https://github.com/gicking/stm8gal/wiki/Building-the-Software.md)
-    - for pinning of the Raspberry Pi GPIO header type "[gpio readall](http://wiringpi.com/the-gpio-utility/)" on the command line, or see e.g. [here](https://pinout.xyz)
+  - configure STM8S Discovery for 3.3V supply to avoid damage to the Raspberry Pi 3.3V GPIOs 
+  - STM8 reset via header pin 12 requires [wiringPi installed with user access](Building-the-Software.md)
+  - for pinning of the Raspberry Pi GPIO header type "[gpio readall](http://wiringpi.com/the-gpio-utility/)" on the command line, or see e.g. [here](https://pinout.xyz)
  
 ![RasPi3_Discovery_UART_Setup](https://github.com/gicking/stm8gal/blob/master/images/RasPi3_Discovery_UART_Setup.jpg)
 ![RasPi_Discovery_UART_connect](https://github.com/gicking/stm8gal/blob/master/images/RasPi_UART_connect.png)
 
 2. software usage:
-
-    -`stm8gal -p /dev/ttyAMA0 -b 57600 -u 2 -w main.ihx -R 3`   (RasPi 1+2)
-
-    -`stm8gal -p /dev/serial0 -b 57600 -u 2 -w main.ihx -R 3`   (RasPi 3)
+  -`stm8gal -p /dev/ttyAMA0 -b 57600 -u 2 -w main.ihx -R 3`   (RasPi 1+2)
+  -`stm8gal -p /dev/serial0 -b 57600 -u 2 -w main.ihx -R 3`   (RasPi 3)
 
 ***
 
@@ -58,7 +58,7 @@ program [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC9
 
 1. connect the [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) to the [Raspberry Pi](https://www.raspberrypi.org/) in the same sequence as shown below. Notes:
     - configure STM8S Discovery for 3.3V supply to avoid damage to the Raspberry Pi 3.3V GPIOs 
-    - STM8 reset via header pin 12 requires [wiringPi installed with user access](https://github.com/gicking/stm8gal/wiki/Building-the-Software.md)
+    - STM8 reset via header pin 12 requires [wiringPi installed with user access](Building-the-Software.md)
     - for pinning of the Raspberry Pi GPIO header type "[gpio readall](http://wiringpi.com/the-gpio-utility/)" on the command line, or see e.g. [here](https://pinout.xyz)
 
 ![RasPi3_Discovery_SPI_Setup](https://github.com/gicking/stm8gal/blob/master/images/RasPi3_Discovery_SPI_Setup.jpg)
