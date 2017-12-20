@@ -49,8 +49,8 @@ Prior to upload the STM8 bootloader needs to be activated via option bytes. For 
 ![RasPi_Discovery_UART_connect](https://github.com/gicking/stm8gal/blob/master/images/RasPi_UART_connect.png)
 
 2. software usage:
-  -`stm8gal -p /dev/ttyAMA0 -b 57600 -u 2 -w main.ihx -R 3`   (RasPi 1+2)
-  -`stm8gal -p /dev/serial0 -b 57600 -u 2 -w main.ihx -R 3`   (RasPi 3)
+   -`stm8gal -p /dev/ttyAMA0 -b 57600 -u 2 -w main.ihx -R 3`   (RasPi 1+2)
+   -`stm8gal -p /dev/serial0 -b 57600 -u 2 -w main.ihx -R 3`   (RasPi 3)
 
 ***
 
