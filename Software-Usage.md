@@ -1,4 +1,4 @@
-_stm8gal_ is a commandline tool without graphical interface (yet). The application is called from the command line or via shell script using the following syntax:
+_stm8gal_ is a commandline tool without graphical interface (volunteers...?). The application is called from the command line or via shell script using the following syntax:
 
 `stm8gal [-h] [-i interface] [-p port] [-b rate] [-u mode] [-R ch] [-e] [-w infile] [-x] [-v] [-r start stop outfile] [-j] [-q]`
 
@@ -70,11 +70,11 @@ program [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC9
 
 ***
 
-- program STM8S `[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)` from Raspberry Pi or Linux workstation via USB with manual reset:
+- program custom [muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf) from Linux workstation via USB with manual reset. Note: board contains [FT232](http://www.ftdichip.com/Products/ICs/FT232R.htm) USB<->UART converter:
 
   -`stm8gal -p /dev/ttyUSB0 -w main.ihx`
 
-- program STM8S `[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)` from Raspberry Pi or Linux workstation via USB with reset via command:
+program STM8S `[muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf)` from Raspberry Pi or Linux workstation via USB with reset via command:
 
   -`stm8gal -p /dev/ttyUSB0 -w main.ihx -R 2`
 
