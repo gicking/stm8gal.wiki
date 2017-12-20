@@ -38,6 +38,22 @@ Prior to upload the STM8 bootloader needs to be activated via option bytes. For 
 
 ## Examples 
 
+##### Program custom [muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf) via USB with manual reset
+
+1. supply the STM8 board via USB (here using a RasPi). This also establishes the USB<->UART connection via the on-board [FT232](http://www.ftdichip.com/Products/ICs/FT232R.htm) adapter
+ 
+2. note name of serial port, e.g. COM10 (Win) or /dev/ttyUSB0 (Linux). Hint: launching _stm8gal_ without argument lists the available ports
+
+![RasPi2_muBoard_Setup](https://github.com/gicking/stm8gal/blob/master/images/RasPi2_muBoard_USB_Setup.jpg)
+
+3. software usage:
+
+   -`stm8gal -p /dev/ttyUSB0 -w main.ihx`   (RasPi 1+2)
+   
+   -`stm8gal -p COM10 -w main.ihx`          (Windows)
+
+***
+
 ##### Program [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) via UART pins from [Raspberry Pi](https://www.raspberrypi.org/) with reset via GPIO
 
 1. connect the [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) to the [Raspberry Pi](https://www.raspberrypi.org/) in the same sequence as shown below. Notes:
@@ -56,21 +72,21 @@ Prior to upload the STM8 bootloader needs to be activated via option bytes. For 
 
 ***
 
-program [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) via SPI pins from [Raspberry Pi](https://www.raspberrypi.org/) using spidev with reset via GPIO:
+##### Program [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) via SPI pins from [Raspberry Pi](https://www.raspberrypi.org/) using spidev with reset via GPIO:
 
 1. connect the [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) to the [Raspberry Pi](https://www.raspberrypi.org/) in the same sequence as shown below. Notes:
-    - configure STM8S Discovery for 3.3V supply to avoid damage to the Raspberry Pi 3.3V GPIOs 
-    - STM8 reset via header pin 12 requires [wiringPi installed with user access](Building-the-Software.md)
-    - for pinning of the Raspberry Pi GPIO header type "[gpio readall](http://wiringpi.com/the-gpio-utility/)" on the command line, or see e.g. [here](https://pinout.xyz)
-
+   - configure STM8S Discovery for 3.3V supply to avoid damage to the Raspberry Pi 3.3V GPIOs 
+   - STM8 reset via header pin 12 requires [wiringPi installed with user access](Building-the-Software.md)
+   - for pinning of the Raspberry Pi GPIO header type "[gpio readall](http://wiringpi.com/the-gpio-utility/)" on the command line, or see e.g. [here](https://pinout.xyz)
+ 
 ![RasPi3_Discovery_SPI_Setup](https://github.com/gicking/stm8gal/blob/master/images/RasPi3_Discovery_SPI_Setup.jpg)
 ![RasPi_Discovery_SPI_connect](https://github.com/gicking/stm8gal/blob/master/images/RasPi_SPI_connect.png)
 
 2. software usage:
 
-  -`stm8gal -i 1 -p /dev/spidev0.0 -w main.ihx -R 3`
+   -`stm8gal -i 1 -p /dev/spidev0.0 -w main.ihx -R 3`
 
-***
+***---------------------------
 
 - program custom [muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf) from Linux workstation via USB with manual reset. Note: board contains [FT232](http://www.ftdichip.com/Products/ICs/FT232R.htm) USB<->UART converter:
 
