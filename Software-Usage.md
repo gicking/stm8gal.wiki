@@ -38,7 +38,7 @@ Prior to upload the STM8 bootloader needs to be activated via option bytes. For 
 
 ## Examples 
 
-### Program [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) via UART pins from [Raspberry Pi](https://www.raspberrypi.org/) with reset via GPIO
+##### Program [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) via UART pins from [Raspberry Pi](https://www.raspberrypi.org/) with reset via GPIO
 
 1. connect the [STM8S Discovery Board](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1673/PF247087?s_searchtype=keyword) to the [Raspberry Pi](https://www.raspberrypi.org/) in the same sequence as shown below. Notes:
   - configure STM8S Discovery for 3.3V supply to avoid damage to the Raspberry Pi 3.3V GPIOs 
