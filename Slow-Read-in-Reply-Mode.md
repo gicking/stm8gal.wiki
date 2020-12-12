@@ -1,4 +1,4 @@
-The _stm8gal_ verify is via reading back the memory content and comparing it with the PC memory image. 
+The _stm8gal_ verify step reads back the STM8 memory content and compares it with the PC memory image. 
 
 However, reading back memory via a 2-wire interface (i.e. Rx and Tx via separate lines) and in "UART reply mode" is **extremely** slow. This is caused by a few ms USB latency for each byte which has to echoed (individually) by the PC. 
 
@@ -10,9 +10,9 @@ Measured times for write/read 32kB of data (2-wire, 115.2kBaud, different UART m
   * duplex mode: write 16.4s, read back 9.4s
   * reply mode: write 16.4s, read back **530s**
 
-Detailed timing depends on PC USB drivers, but a small USB latency seems unavoidable. For example measured CH340G latency is only 2.3ms, which adds up to >1min for reading 32kB.
+Detailed timing depends on PC USB drivers, but a small USB latency seems unavoidable. For example measured CH340G latency is only 2.3ms, which adds up to >1min for reading 32kB. See [issue 20](https://github.com/gicking/stm8gal/issues/20)
 
-Reply mode is a property of the used STM8 device and UART (see [UM0560](https://www.st.com/content/st_com/en/search.html#q=CD00201192-t=resources-page=1)), i.e. it cannot be changed by _stm8gal_.
+Reply mode is a property of the used STM8 device and UART (see [UM0560](https://www.st.com/content/st_com/en/search.html#q=CD00201192-t=resources-page=1)), i.e. the ROM-BL behavior cannot be changed by _stm8gal_.
 
 Proposals: 
 * upload custom RAM routine to read back specified memory range without echo -> same as before, only without echo
